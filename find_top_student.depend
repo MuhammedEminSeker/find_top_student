@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1757854785 source:c:\users\admin\desktop\githubprojelerim\find_top_student\main.c
+	<stdio.h>
+	<string.h>
+
